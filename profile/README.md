@@ -40,13 +40,13 @@ MATx binds student practice, understandable feedback and the teacher's
 next-step decision into one trackable workflow:
 
 ```text
-┌────────────────┐    ┌─────────────────────┐    ┌─────────────────────┐    ┌──────────────────────┐
-│  student       │──▶ │  verifiable         │──▶ │  targeted next      │──▶ │  teacher decides:    │
-│  answers       │──▶ │  error-pattern      │──▶ │  exercise from the  │──▶ │  accept · modify ·   │
-└────────────────┘    │  signal — a         │──▶ │  skill graph        │──▶ │  ignore              │
-                      │  hypothesis, not    │    └─────────────────────┘    └──────────────────────┘
-                      │  a diagnosis        │                                                       
-                      └─────────────────────┘                                                       
+┌────────────────┐     ┌─────────────────────┐     ┌─────────────────────┐     ┌──────────────────────┐
+│                │     │  verifiable         │     │                     │     │                      │
+│  student       │     │  error-pattern      │     │  targeted next      │     │  teacher decides:    │
+│  answers       │───▶│  signal — a         │───▶│  exercise from the  │───▶│  accept · modify ·   │
+│                │     │  hypothesis, not    │     │  skill graph        │     │  ignore              │
+│                │     │  a diagnosis        │     │                     │     │                      │
+└────────────────┘     └─────────────────────┘     └─────────────────────┘     └──────────────────────┘                  
 ```
 
 Every answer produces a **verifiable error-pattern signal** — explicitly a
